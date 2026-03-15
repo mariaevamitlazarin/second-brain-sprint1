@@ -1,0 +1,26 @@
+﻿<Properties StartupConfiguration="{631BFA40-319F-418E-9E89-35EF64BE6754}|Default">
+  <MonoDevelop.Ide.Workbench ActiveDocument="../../Documents/DEV SPACE/Python Class/Aula 01 _ Python/gabarito.py">
+    <Files>
+      <File FileName="PythonClass_1/Class1.cs" Line="1" Column="1" />
+      <File FileName="../../Documents/DEV SPACE/Python Class/Aula 01 _ Python/gabarito.py" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Python Class Aula 1 - automacao" expanded="True">
+            <Node name="PythonClass_1" expanded="True">
+              <Node name="Class1.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.PythonClass__1 PreferredExecutionTarget="MonoDevelop.Default" FirstBuild="True" />
+</Properties>
